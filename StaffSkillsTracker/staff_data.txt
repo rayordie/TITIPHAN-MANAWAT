@@ -1,0 +1,2 @@
+STAFF|PermanentStaff|Sarah|Lead Developer|IT|5|N/A
+STAFF|ContractStaff|James|Network Engineer|Infrastructure|3|31/12/2026
